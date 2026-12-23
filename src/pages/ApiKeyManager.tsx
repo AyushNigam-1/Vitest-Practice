@@ -1,4 +1,4 @@
-import { notify } from "./notify";
+import { notify } from "../components/notify";
 import { useEffect, useState } from "react";
 import { createKey, fetchKeys, type ApiKey } from "../services/keyApi";
 

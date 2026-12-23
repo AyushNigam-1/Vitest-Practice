@@ -21,14 +21,14 @@ vi.mock("../services/workspaceApi", () => ({
     },
 }));
 
-vi.mock("./notify", () => ({
+vi.mock("../components/notify", () => ({
     notify: {
         success: mockNotifySuccess,
         error: mockNotifyError,
     },
 }));
 
-vi.mock("./VirtualList", () => ({
+vi.mock("../components/VirtualList", () => ({
     VirtualList: React.forwardRef(
         ({ children }: { children: React.ReactNode }, ref: React.Ref<unknown>) => {
             React.useImperativeHandle(ref, () => ({

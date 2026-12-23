@@ -1,16 +1,16 @@
 import ApiKeyManager from "./ApiKeyManager";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { createKey, fetchKeys } from "../services/keyApi";
+import { notify } from "../components/notify";
 import userEvent from "@testing-library/user-event";
-import { notify } from "./notify";
+import { createKey, fetchKeys } from "../services/keyApi";
+import { act, fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("../services/keyApi", () => ({
     fetchKeys: vi.fn(),
     createKey: vi.fn()
 }))
 
-vi.mock("./notify", () => ({
+vi.mock("../components/notify", () => ({
     notify: {
         success: vi.fn(),
         error: vi.fn(),

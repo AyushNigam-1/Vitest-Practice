@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { Modal } from "./Modal";
-import { notify } from "./notify";
+import { Modal } from "../components/Modal";
+import { notify } from "../components/notify";
 import { submitTicket } from "../services/ticketApi";
 import { useUser } from "./UserContext";
 

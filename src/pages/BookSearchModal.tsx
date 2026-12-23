@@ -1,5 +1,5 @@
-import { Modal } from "./Modal";
-import { useCache } from "./CacheProvider";
+import { Modal } from "../components/Modal";
+import { useCache } from "../components/CacheProvider";
 import { useEffect, useState } from "react";
 import { searchBooks, type Book } from "../services/bookApi";
 

@@ -15,11 +15,11 @@ vi.mock("../services/newsletterApi", () => ({
     subscribeToNewsletter: vi.fn()
 }))
 
-vi.mock("./navigation", () => ({
+vi.mock("../components/navigation", () => ({
     useRouter: vi.fn(() => ({ push: mockPush })),
 }));
 
-vi.mock("./toast", () => ({
+vi.mock("../components/toast", () => ({
     toast: {
         success: mockSuccess,
         error: mockError,

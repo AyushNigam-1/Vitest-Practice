@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "../services/workspaceApi";
-import { notify } from "./notify";
-import { VirtualList, type VirtualListHandle } from "./VirtualList";
+import { notify } from "../components/notify";
+import { VirtualList, type VirtualListHandle } from "../components/VirtualList";
 
 interface Member {
     id: string;

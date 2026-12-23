@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 import { searchBooks, type Book } from "../services/bookApi";
 import userEvent from "@testing-library/user-event";
 import { render, screen } from "@testing-library/react";
-import { CacheProvider } from "./CacheProvider";
+import { CacheProvider } from "../components/CacheProvider";
 
 vi.mock("../services/bookApi", () => ({
     searchBooks: vi.fn()

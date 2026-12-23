@@ -5,18 +5,18 @@ import { UserProvider } from "./UserContext";
 import SupportTicketModal from "./SupportTicketModal";
 import SupportTicketModalProps from "./SupportTicketModal";
 import { submitTicket } from "../services/ticketApi";
-import { notify } from "./notify";
+import { notify } from "../components/notify";
 
 vi.mock("../services/ticketApi", () => ({
     submitTicket: vi.fn()
 }))
 
-vi.mock("./Modal", () => ({
+vi.mock("../components/Modal", () => ({
     Modal: ({ open, children }: { open: boolean; children: React.ReactNode }) =>
         open ? <div>{children}</div> : null,
 }));
 
-vi.mock("./notify", () => ({
+vi.mock("../components/notify", () => ({
     notify: {
         success: vi.fn(),
         error: vi.fn(),

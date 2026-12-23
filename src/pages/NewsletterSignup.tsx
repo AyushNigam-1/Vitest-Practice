@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { useRouter } from "./navigation";
+import { useRouter } from "../components/navigation";
 import { subscribeToNewsletter } from "../services/newsletterApi";
-import { toast } from "./toast";
+import { toast } from "../components/toast";
 
 
 export default function NewsletterSignup() {
