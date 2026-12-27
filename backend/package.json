@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:unit": "vitest run --project=unit",
+    "test:integration": "vitest run --project=integration --silent=false"
   },
   "repository": {
     "type": "git",
@@ -20,10 +21,21 @@
   },
   "homepage": "https://github.com/AyushNigam-1/Vitest-Practice#readme",
   "dependencies": {
+    "@apollo/server": "^6.0.1",
+    "express": "^5.3.0",
+    "graphql": "^17.1.0",
+    "ioredis": "^6.2.0",
+    "mongodb": "^8.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@testcontainers/mongodb": "^12.2.4",
+    "@testcontainers/redis": "^12.2.4",
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "testcontainers": "^12.2.4",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }

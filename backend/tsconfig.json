@@ -12,6 +12,8 @@
         "noEmit": true
     },
     "include": [
-        "src"
+        "src",
+        "tests/integration/vitest.d.ts",
+        "tests"
     ]
 }
