@@ -1,7 +1,7 @@
 import Redis from "ioredis";
 import { Db, MongoClient } from "mongodb";
 import { MongoCachedDraftRepository } from "./draftRepo";
-import { afterAll, assert, beforeAll, beforeEach, describe, expect, inject, it } from "vitest";
+import { afterAll, assert, beforeAll, beforeEach, describe, expect, inject, it, vi } from "vitest";
 import request from "supertest"
 import { createApolloServer } from "../../src/graphql";
 import { signToken } from "../../src/tokenService";

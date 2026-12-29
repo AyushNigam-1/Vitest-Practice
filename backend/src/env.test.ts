@@ -1,6 +1,14 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 describe("ThemeAndEnvBanner", () => {
+    const { mockGenerateTokenId } = vi.hoisted(() => ({
+        mockGenerateTokenId: vi.fn(() => "fixed-id")
+    }))
+
+    vi.mock("./cryptoHelper", () => ({
+        generateTokenId: mockGenerateTokenId
+    }))
+
     beforeEach(() => {
         vi.resetModules();
     });

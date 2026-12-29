@@ -5,6 +5,7 @@ import { logger } from "./logger";
 describe("resilience", () => {
     beforeEach(() => {
         vi.useFakeTimers();
+        vi.advanceTimersByTime
     });
 
     afterEach(() => {

@@ -1,7 +1,6 @@
 import { usePagination } from "./usePagination";
-import { describe, expect, it, vi } from "vitest";
-import userEvent from "@testing-library/user-event";
-import { render, renderHook, screen } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
+import {  renderHook } from "@testing-library/react";
 import { act } from "react";
 
 describe("usePagination", () => {
